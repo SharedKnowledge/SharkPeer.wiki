@@ -1,8 +1,7 @@
 # Developer Guide
 1. [Concept](./Home)
 2. [Basic](./SharkPeerBasic)
-3. [Components support](./SharkPeer)
-4. [Create an Instance](./Create)
+3. [Components support](https://github.com/SharedKnowledge/ASAPJava/wiki/SharkComponent)
 # Docs & components
 * [Java Doc](http://sharksystem.net/asap/javadocSharkPeer)
 * [ASAPAndroid](http://sharksystem.net/asap/javadocASAPAndroid/)
