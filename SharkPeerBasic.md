@@ -10,8 +10,13 @@ Key value pair can be added and retrieved to a SharkPeer instance by calling ```
 Two peer can be compared by calling ```samePeer()```. It returns true if both peer have the same ID.
 
 # Get an instance
-An object can be created by calling one of three constructors of [SharkPeerBasicImpl](http://www.sharksystem.net/asap/javadocSharkPeer/net/sharksystem/SharkPeerBasicImpl.html) like
+You should be careful if you are going to work with this basic interface instead of the fully-fleshed [SharkPeerFS](https://github.com/SharedKnowledge/ASAPJava/wiki/SharkComponent#setup-shark-peer). You are warned. Let’s proceed.
+
+There are three constructors. Two of them are only useful inside the developer framework. One can be of help under some circumstances, though. You wrap a SharkPeer around an ASAPPeer. 
 
 ```java
-SharkPeerBasic sharkPeerBasic = new SharkPeerBasic();
+ASAPPeer asapPeer = ...; // created before
+SharkPeerBasic = wrapper = SharkPeerBasicImpl(asapPeer);
+wrapper.putExtra("KEY", "value".getBytes());
 ```
+You cannot manage components with this instance. You can work with extra data and manage hubs. 
