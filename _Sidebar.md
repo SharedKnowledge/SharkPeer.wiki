@@ -5,7 +5,7 @@
 3. [Components support](https://github.com/SharedKnowledge/ASAPJava/wiki/SharkComponent)
 # Docs & components
 * [Java Doc](http://sharksystem.net/asap/javadocSharkPeer)
-* [ASAPAndroid](http://sharksystem.net/asap/javadocASAPAndroid/)
+* [ASAPAndroid](https://github.com/SharedKnowledge/ASAPAndroid/wiki)
 * [ASAPJava](https://github.com/SharedKnowledge/ASAPJava/wiki)
 * [ASAPHub](https://github.com/SharedKnowledge/ASAPHub/wiki)
 * [SharkPeer](https://github.com/SharedKnowledge/SharkPeer/wiki)
