@@ -1,0 +1,1 @@
+[SharkPeerBasic](http://sharksystem.net/asap/javadocSharkPeer/net/sharksystem/SharkPeerBasic.html) is an interface. 
