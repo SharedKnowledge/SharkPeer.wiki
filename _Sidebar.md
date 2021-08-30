@@ -4,7 +4,7 @@
 3. [Components support](./SharkPeer)
 4. [Create an Instance](./Create)
 # Docs & components
-* [Java Doc](www.sharksystem.net/asap/javadocSharkPeer)
+* [Java Doc](http://sharksystem.net/asap/javadocSharkPeer)
 * [ASAPAndroid](http://sharksystem.net/asap/javadocASAPAndroid/)
 * [ASAPJava](https://github.com/SharedKnowledge/ASAPJava/wiki)
 * [ASAPHub](https://github.com/SharedKnowledge/ASAPHub/wiki)
