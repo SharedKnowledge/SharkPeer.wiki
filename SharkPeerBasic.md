@@ -1,1 +1,4 @@
 [SharkPeerBasic](http://sharksystem.net/asap/javadocSharkPeer/net/sharksystem/SharkPeerBasic.html) is an interface. 
+It describes several functions which are added to an ASAPPeer. First of all, an instance of ASAPPeer can be retrieved by calling ```getASAPPeer()  ```
+
+An instance might not yet be set or it is not properly initialized. An Exception is thrown in those cases.
