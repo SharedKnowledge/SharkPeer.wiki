@@ -22,7 +22,7 @@ We need to know those formats descriptions when we integrate another component.
 
 2. _Initialization / Dependencies_ Some components need to be initialized before usage. Components use each other. We need a way to initialize and connect components during system start up.
  
-3. _Setting up such an united applications is a two step process_: First, all components have to be initialized and have to announce their formats. Second, the ASAPPeer can be started.
+3. _Peer startup_ In the end, there is still just a single ASAP peer sending an receiving messages. This peer must be started after the initialization process.
 
 # Shark Component
 Your ASAP application has to become a SharkComponent to become a part of such a united ASAP Application – a Shark Application.
