@@ -36,13 +36,15 @@ Lets assume another component ```DependingComponent``` that uses methods of ```P
 System initialization could look like this.
 
 ```java
+// independent factory
 SharkComponentFactory providerFactory = new ProviderComponentFactory();
-// note get Component has no parameter - never.
+// note: getComponent() has no parameters - never.
 ProviderComponent provider = (ProviderComponent)providerFactory.getComponent();
 
-// dependent factory need instance of another component to be created.
+// dependent factory needs instance of another component to be created.
 SharkComponentFactory dependentFactory = new DependingComponentFactory(provider);
 
-// no parameter. Factory has already got reference of provider
+// factory has a reference on a provider component instance and 
+// can put it into component during creation.
 DependingComponent dependentComponent = (DependingComponent)dependentFactory.getComponent();
 ```
