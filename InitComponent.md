@@ -25,3 +25,12 @@ YourComponent component = (YourComponent) factory.getComponent();
 
 A factory object is used to produce an instance of your component object. Now, developers can call methods on your component (```component.yourMethod1();```).
 
+# Dependent components
+
+Components use others. That is what they are made for. There is a chain (never a circle!) of dependencies in most software systems.
+
+Lets assume a component ```ProviderComponent``` . There is a corresponing factory (```ProviderComponent```). It offers methods to others. It does not need to know its using components.
+
+Lets assume another component ```UsingComponent``` that uses methods of ```ProviderComponent```. Component developers are very aware of the providing component. This component is actually required to initialize an instance of ```UsingComponent```. This requirement can be set into software by defining a dependent factory.
+
+System initialization could look like this.
