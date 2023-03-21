@@ -1,13 +1,7 @@
-# Why a component model
-You are about to implement your on application. You have no plans to provide your code others. You have no plans to invite others into your project. Great. You do not need a component model. All others do.
-
-[ASAP peer can send and receive messages](https://github.com/SharedKnowledge/ASAPJava/wiki/ASAPPeer). 
-
-
-
-# TODO - this section will be re-written
 # Setup
-Before you anything else: Add two additional libraries to your project: [SharkPeer](https://github.com/SharedKnowledge/SharkPeer/releases) and [ASAPHub](https://github.com/SharedKnowledge/ASAPHub/releases).
+[You are familar with programming an ASAP peer?](https://github.com/SharedKnowledge/ASAPJava/wiki/Setup). Very good. Let's talk about components.
+ 
+But before we start:: Add two additional libraries to your project: [SharkPeer](https://github.com/SharedKnowledge/SharkPeer/releases) and [ASAPHub](https://github.com/SharedKnowledge/ASAPHub/releases).
 
 This is out of the way now. Let's talk about our component model. 
 
