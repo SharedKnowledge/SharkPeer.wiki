@@ -14,9 +14,10 @@ You component is described by a a single interface (```YourComponent```). It mus
 
 The ```@ASAPFormats``` annotation is mandatory. All supported formats must be declared with the ```formats``` parameter. That's it. You have successfully declared your ASAP application as Shark Component. 
 
-Now you need to implement a method that allows others to [set initialize your component](./InitComponent). Your component does not require any initialization process? Good for your. Method implementation will be very easy for you. Nevertheless, there must be anything others can use.
-
 # Example
 [SharkPKI project](https://github.com/SharedKnowledge/SharkPKI/wiki) provides a Public Key Infrastrcuture as Shark Component. Its features are explained in a single interfaces: [SharkPKIComponent](https://github.com/SharedKnowledge/SharkPKI/blob/master/src/net/sharksystem/pki/SharkPKIComponent.java)
 
 This component uses two formats and provides a list of methods. Have a closer look. It provides all you need for data encryption and certificate exchange.
+
+# Next
+Now you need to implement a method that allows others to [set initialize your component](./InitComponent). Your component does not require any initialization process? Good for your. Method implementation will be very easy for you. Nevertheless, there must be anything others can use.
