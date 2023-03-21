@@ -6,6 +6,8 @@ Your component get a reference of a running ASAP peer. The whole system is initi
 # Example
 Following code is copied from our [Shark PKI component implementation](https://github.com/SharedKnowledge/SharkPKI/blob/master/src/net/sharksystem/pki/SharkPKIComponentImpl.java).
 
+It is just an example.
+
 ```java
 @Override
     public void onStart(ASAPPeer asapPeer) throws SharkException {
@@ -29,3 +31,10 @@ Following code is copied from our [Shark PKI component implementation](https://g
         }
     }
 ```
+Details are of less interest but the bigger picture.
+
+Once we have access to a peer we have also access to its storage. In that case a [ASAPStorage](https://github.com/SharedKnowledge/ASAPJava/wiki/ASAPStorage) is accessed. 
+
+Our software can (and in most cases must) add itself as [listener to incoming messages](https://github.com/SharedKnowledge/ASAPJava/wiki/ASAPPeer#message-received-listener).
+
+That's plain ASAP programming again.
