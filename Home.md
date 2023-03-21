@@ -20,7 +20,7 @@ Just a few issues needs to be tackled by a component model:
 1. _Different applications must not use the same format_. ASAP applications will exchange different data and provide different features. ASAP applications make themself distinguishable by defining an application name (e.g. ```"application/x-yourAppName"```). 
 We need to know those formats descriptions when we integrate another component.
 
-2. _Initialization / Dependencies_ Some components need to be initialized before usage. Some makes others. We need a way to set up components in a well structured manner.
+2. _Initialization / Dependencies_ Some components need to be initialized before usage. Components use each other. We need a way to initialize and connect components during system start up.
  
 3. _Setting up such an united applications is a two step process_: First, all components have to be initialized and have to announce their formats. Second, the ASAPPeer can be started.
 
