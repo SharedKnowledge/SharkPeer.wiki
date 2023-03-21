@@ -1,4 +1,4 @@
-
+# Why a component model
 
 # TODO - this section will be re-written
 # Setup
