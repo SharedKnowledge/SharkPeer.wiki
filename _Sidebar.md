@@ -4,8 +4,8 @@
 # Shark Components
 1. [Describe your component](./DescribeComponent)
 2. [Component initialization](./InitComponent)
-2. [Your component setup](./SetupComponent)
 3. [Setup Shark App](./SetupSharkApp)
+2. [Component launch](./LaunchComponent)
 # Connection Management
 1. [Single Connections](./SingleConnections)
 2. [Multiple Connections](./MultipleConnections)
