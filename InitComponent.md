@@ -17,13 +17,13 @@ public class YourComponentFactory implements SharkComponentFactory {
 ## Init a component
 Developers using a component need two things: A factory and component interface.
 
-Code initializing your component would look likes this:
+Code initializing your component could look likes this:
 ```java
 YourComponentFactory factory = YourComponentFactory(); 
 YourComponent component = (YourComponent) factory.getComponent();
 ```
 
-A factory object is used to produce an instance of your component object. Now, developers can call methods on your component (```component.yourMethod1();```).
+A factory object is used to produce an instance of your component object. Now, developers can call methods on your component (```component.yourMethod1();```). Use this code skeleton to implement e.g. unit test. A real setup is explained in the [set step](./SetupSharkApp).
 
 # Dependent components
 
@@ -48,6 +48,7 @@ SharkComponentFactory dependentFactory = new DependingComponentFactory(provider)
 // can put it into component during creation.
 DependingComponent dependentComponent = (DependingComponent)dependentFactory.getComponent();
 ```
+Use this code skeleton to implement e.g. unit test. A real setup is explained in the [set step](./SetupSharkApp). It is slighthly different.
 
 # Example
 [SharkPKIComponentFactory](http://sharksystem.net/asap/javadocASAPCertificates/net/sharksystem/pki/SharkPKIComponentFactory.html) can make use of others components but does not need to. In that case, a remote key store can be injected or it can choose its own.
