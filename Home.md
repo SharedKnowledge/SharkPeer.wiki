@@ -1,10 +1,3 @@
-# Setup
-[You are familar with programming an ASAP peer?](https://github.com/SharedKnowledge/ASAPJava/wiki/Setup). Very good. Let's talk about components.
- 
-But before we start:: Add two additional libraries to your project: [SharkPeer](https://github.com/SharedKnowledge/SharkPeer/releases) and [ASAPHub](https://github.com/SharedKnowledge/ASAPHub/releases).
-
-This is out of the way now. Let's talk about our component model. 
-
 # Table of content
 * [Concepts](#what-is-to-be-coordinated)
 * [Shark Component](#shark-component)
@@ -12,11 +5,19 @@ This is out of the way now. Let's talk about our component model.
 * [Setup Shark Peer](#setup-shark-peer)
    * [Shark Peer startup](#shark-peer-startup)
 
-Your apps would most probably be helpful in other applications. We need components. We need a way to put them together.
+# Setup
+[You are familar with programming an ASAP peer?](https://github.com/SharedKnowledge/ASAPJava/wiki/Setup). Very good. Let's talk about components.
+ 
+But before we start:: Add two additional libraries to your project: [SharkPeer](https://github.com/SharedKnowledge/SharkPeer/releases) and [ASAPHub](https://github.com/SharedKnowledge/ASAPHub/releases).
+
+# Why we need a component model?
+Your apps will most probably be very helpful in other applications. Developers do not like to read lengthy documents, though. We need a slim mutual understanding how to integrate code from others to your project or vice versa. We need components. 
+
 That is what we call **Shark – Shared Knowledge**. It is a concept: Implement decentralized apps (based on ASAP) and make them work together.
 
-# What is to be coordinated?
-It is not even difficult. Each ASAP application uses an ASAPPeer to communicate with others. Applications can be distinguished by a format. Obviously: 
+
+
+Each ASAP application uses an ASAPPeer to communicate with others. Applications can be distinguished by a format. Obviously: 
 
 1. _Different applications must not use the same format_. ASAP itself uses some formats for internal management purposes. They must not be used either.
 
