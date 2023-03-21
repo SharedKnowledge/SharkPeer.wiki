@@ -39,18 +39,31 @@ In other words: A component is added by means of its factory not with its instan
 (Reason (can be ignored): We did it in another way in a previous version. It can lead to frustrating and hardly discoverable bugs when components are created twice (which is a bug). In that case, a peer dealt with one instance but a user interface with another one. Unfortunately it happened more than once and took very long time to figure the problem out. This solution looks a bit difficult but it is stable.)
 
 ## Setup Dependent Components
+Setting up dependent components is a bit - but really just a bit - more complex. 
 
-
+Here comes an example.
 
 It could look like this:
 ```java
-// assumed we need our two components from the previous section
+// peer is created same way
+SharkPeer sharkPeer = new SharkPeerFS(ALICE, ALICE_ROOTFOLDER);
+
 // independent factory
 SharkComponentFactory providerFactory = new ProviderComponentFactory();
-// dependent factory
-SharkComponentFactory dependentFactory = new DependingComponentFactory(provider);
 
-// factory has a reference on a provider component instance and 
-// can put it into component during creation.
-DependingComponent dependentComponent = (DependingComponent)dependentFactory.getComponent();
+// can add this component directly to our peer
+sharkPeer.addComponent(providerFactory, ProviderComponent.class);
+
+// dependent factory requires an instance(!) of our provider class, though
+// we need to get component instance from our peer; ensures using same instance.
+ProviderComponent providerComponent = (ProviderComponent)sharkPeer.getComponent(ProviderComponent.class);
+
+// setup dependent factory
+SharkComponentFactory dependentFactory = new DependingComponentFactory(providerComponent);
+
+// now we can add component with a factory object
+sharkPeer.addComponent(dependentFactory , DependingComponent.class);
+
+// system setup is done - start the system
+sharkPeer.start();
 ```
