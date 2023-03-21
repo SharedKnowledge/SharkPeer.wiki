@@ -1,5 +1,7 @@
 # Why a component model
-You are about to implement your on application. You have no plans to provide your code others. You have no plans to invite others into your project. Great. You do not need a component model. All others do. Why?
+You are about to implement your on application. You have no plans to provide your code others. You have no plans to invite others into your project. Great. You do not need a component model. All others do.
+
+[ASAP peer can send and receive messages](https://github.com/SharedKnowledge/ASAPJava/wiki/ASAPPeer). 
 
 
 
