@@ -1,5 +1,5 @@
 # Shark Component Description
-Let#s start with an example:
+Let's start with an example:
 
 ```java
 @ASAPFormats(formats = {YourComponent.FORMAT_A, YourComponent.FORMAT_B})
