@@ -3,7 +3,7 @@
  
 But before we start:: Add two additional libraries to your project: [SharkPeer](https://github.com/SharedKnowledge/SharkPeer/releases) and [ASAPHub](https://github.com/SharedKnowledge/ASAPHub/releases).
 
-Two things are to be discussed in this wiki: Our Shark Component model and connection management. 
+Two things are to be discussed in this wiki: Our [Shark Component Model](#shark-component-model) and [connection management](#connection-management). 
 
 # Shark Component Model
 Your apps will most probably be very helpful in other applications. Developers do not like to read lengthy documents, though. We need a slim mutual understanding how to integrate code from others to your project or vice versa.
