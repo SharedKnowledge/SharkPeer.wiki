@@ -15,7 +15,7 @@ Your apps will most probably be very helpful in other applications. Developers d
 
 That is what we call **Shark – Shared Knowledge**. It is a concept: Implement decentralized apps (based on ASAP) and make them work together.
 
-
+ASAP applications will exchange different data and provide different features. ASAP applications make themself distinguishable by defining an application name (e.g. ```"application/x-yourAppName"```). 
 
 Each ASAP application uses an ASAPPeer to communicate with others. Applications can be distinguished by a format. Obviously: 
 
