@@ -1,10 +1,10 @@
 # Introduction
 * [Shark Components](./Home)
 # Shark Components
-0. [Implement your SharkComponent](./ImplementComponent)
-1. [Setup Shark App](./SetupSharkApp)
+1. [Implement your SharkComponent](./ImplementComponent)
+2. [Setup Shark App](./SetupSharkApp)
 # Connection Management
-0. [Single Connections](./SingleConnections)
-1. [Multiple Connections](./MultipleConnections)
-2. [Multiple Protocols](./MultipleProtocols)
-3. [Dealing with Ad-hoc protocols](./AdhocProtocols)
+1. [Single Connections](./SingleConnections)
+2. [Multiple Connections](./MultipleConnections)
+3. [Multiple Protocols](./MultipleProtocols)
+4. [Dealing with Ad-hoc protocols](./AdhocProtocols)
