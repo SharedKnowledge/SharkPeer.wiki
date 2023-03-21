@@ -59,10 +59,10 @@ sharkPeer.addComponent(providerFactory, ProviderComponent.class);
 ProviderComponent providerComponent = (ProviderComponent)sharkPeer.getComponent(ProviderComponent.class);
 
 // setup dependent factory
-SharkComponentFactory dependentFactory = new DependingComponentFactory(providerComponent);
+SharkComponentFactory dependingFactory = new DependingComponentFactory(providerComponent);
 
 // now we can add component with a factory object
-sharkPeer.addComponent(dependentFactory , DependingComponent.class);
+sharkPeer.addComponent(dependingFactory, DependingComponent.class);
 
 // system setup is done - start the system
 sharkPeer.start();
