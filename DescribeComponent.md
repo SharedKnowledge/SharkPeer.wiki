@@ -15,6 +15,6 @@ You component is described by a a single interface (```YourComponent```). It mus
 The ```@ASAPFormats``` annotation is mandatory. All supported formats must be declared with the ```formats``` parameter. That's it. You have successfully declared your ASAP application as Shark Component. 
 
 # Example
-SharkPKI project provides a Public Key Infrastrcuture as Shark Component. Its features are explained in a single interfaces, [SharkPKIComponent](https://github.com/SharedKnowledge/SharkPKI/blob/master/src/net/sharksystem/pki/SharkPKIComponent.java)
+[SharkPKI project](https://github.com/SharedKnowledge/SharkPKI/wiki) provides a Public Key Infrastrcuture as Shark Component. Its features are explained in a single interfaces: [SharkPKIComponent](https://github.com/SharedKnowledge/SharkPKI/blob/master/src/net/sharksystem/pki/SharkPKIComponent.java)
 
-That is actually a bad example. We strongly suggest to use a **single format for each application**. Nevertheless, in rare cases, more than one is necessary. Just one format is better, though.
+This component uses two formats and provides a list of methods. Have a closer look. It provides all you need for data encryption and certificate exchange.
