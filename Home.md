@@ -11,15 +11,14 @@
 But before we start:: Add two additional libraries to your project: [SharkPeer](https://github.com/SharedKnowledge/SharkPeer/releases) and [ASAPHub](https://github.com/SharedKnowledge/ASAPHub/releases).
 
 # Why we need a component model?
-Your apps will most probably be very helpful in other applications. Developers do not like to read lengthy documents, though. We need a slim mutual understanding how to integrate code from others to your project or vice versa. We need components. 
+Your apps will most probably be very helpful in other applications. Developers do not like to read lengthy documents, though. We need a slim mutual understanding how to integrate code from others to your project or vice versa.
 
 That is what we call **Shark – Shared Knowledge**. It is a concept: Implement decentralized apps (based on ASAP) and make them work together.
 
-ASAP applications will exchange different data and provide different features. ASAP applications make themself distinguishable by defining an application name (e.g. ```"application/x-yourAppName"```). 
+Just a few problems needs to be solved by our component model:
 
-Each ASAP application uses an ASAPPeer to communicate with others. Applications can be distinguished by a format. Obviously: 
-
-1. _Different applications must not use the same format_. ASAP itself uses some formats for internal management purposes. They must not be used either.
+1. _Different applications must not use the same format_. ASAP applications will exchange different data and provide different features. ASAP applications make themself distinguishable by defining an application name (e.g. ```"application/x-yourAppName"```). 
+.
 
 Applications might have dependencies. There is for instance an ASAP application that manages certificates. It is strongly recommended to use it instead implementing your own. This application must be initialized before an application that uses it.
 
