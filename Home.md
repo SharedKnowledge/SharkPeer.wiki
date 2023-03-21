@@ -1,4 +1,7 @@
 # Why a component model
+You are about to implement your on application. You have no plans to provide your code others. You have no plans to invite others into your project. Great. You do not need a component model. All others do. Why?
+
+
 
 # TODO - this section will be re-written
 # Setup
