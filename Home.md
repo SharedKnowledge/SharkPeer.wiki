@@ -15,7 +15,7 @@ Your apps will most probably be very helpful in other applications. Developers d
 
 That is what we call **Shark – Shared Knowledge**. It is a concept: Implement decentralized apps (based on ASAP) and make them work together.
 
-Just a few problems needs to be solved by our component model:
+Just a few issues needs to be tackled by a component model:
 
 1. _Different applications must not use the same format_. ASAP applications will exchange different data and provide different features. ASAP applications make themself distinguishable by defining an application name (e.g. ```"application/x-yourAppName"```). 
 .
