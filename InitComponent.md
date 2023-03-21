@@ -1,7 +1,7 @@
 # Initialize your component
-Who could better describe the creation of your application then you? You do not want to explain others how to do this? Even if you would: Would you like to read lengthy explanations of others? I do not think so.
+Some software requires initialization, e.g. a database must be opened, some encryption key retrieved. Some software does not require any initialization process at all. That is not what we talk about.
 
-Fortunately, there is design pattern for that: [Factory pattern](https://en.wikipedia.org/wiki/Factory_method_pattern). You provide code that sets up your applications. That code is in a factory object.
+We talk about means to allow others to use your component. You have to provide a factory ([Factory pattern](https://en.wikipedia.org/wiki/Factory_method_pattern) is a good thing). 
 
 ```java
 public class YourComponentFactory implements SharkComponentFactory {
