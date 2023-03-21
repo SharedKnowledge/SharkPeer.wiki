@@ -3,8 +3,6 @@
  
 But before we start:: Add two additional libraries to your project: [SharkPeer](https://github.com/SharedKnowledge/SharkPeer/releases) and [ASAPHub](https://github.com/SharedKnowledge/ASAPHub/releases).
 
-Two things are to be discussed in this wiki: Our [Shark Component Model](#shark-component-model) and [connection management](#connection-management). 
-
 # Shark Component Model
 Your apps will most probably be very helpful in other applications. Developers do not like to read lengthy documents, though. We need a slim mutual understanding how to integrate code from others to your project or vice versa.
 
@@ -20,5 +18,3 @@ We need to know those formats descriptions when we integrate another component.
 3. _Peer startup_ In the end, there is still just a single ASAP peer sending an receiving messages. This peer must be started after the initialization process.
 
 Continue with [how to describe your component](./DescribeComponent).
-
-# Connection Management
