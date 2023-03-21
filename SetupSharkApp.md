@@ -32,7 +32,13 @@ YourComponent yourComponent = (YourComponent)sharkPeer.getComponent(YourComponen
 // start peer == start system
 sharkPeer.start();
 ```
-So far so good.
+We need to stress one important detail: Shark peers create components using their factory. Components instances are _not_ injected into peers.
+
+In other words: A component is added by means of its factory not with its instances. 
+
+(Reason (can be ignored): We did it in another way in a previous version. It can lead to frustrating and hardly discoverable bugs when components are created twice (which is a bug). In that case, a peer dealt with one instance but a user interface with another one. Unfortunately it happened more than once and took very long time to figure the problem out. This solution looks a bit difficult but it is stable.)
+
+## Setup Dependent Components
 
 
 
