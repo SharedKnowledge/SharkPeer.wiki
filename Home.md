@@ -24,6 +24,8 @@ We need to know those formats descriptions when we integrate another component.
  
 3. _Peer startup_ In the end, there is still just a single ASAP peer sending an receiving messages. This peer must be started after the initialization process.
 
+Continue with [how to describe your component](./DescribeComponent).
+
 # Shark Component
 Your ASAP application has to become a SharkComponent to become a part of such a united ASAP Application – a Shark Application.
 
