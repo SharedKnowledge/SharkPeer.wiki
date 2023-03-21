@@ -27,21 +27,6 @@ We need to know those formats descriptions when we integrate another component.
 Continue with [how to describe your component](./DescribeComponent).
 
 
-# Shark Component Factory
-Who could better describe the creation of your application then you? You do not want to explain others how to do this? Even if you would: Would you like to read lengthy explanations of others? I do not think so.
-
-Fortunately, there is design pattern for that: [Factory pattern](https://en.wikipedia.org/wiki/Factory_method_pattern). You provide code that sets up your applications. That code is in a factory object.
-
-```java
-public class YourComponentFactory implements SharkComponentFactory {
-    @Override
-    public SharkComponent getComponent() {
-        YourComponent yourComponentInstance = …;
-       // do your initialization / creation
-        return yourComponentInstance;
-    }
-}
-```
 
 # Setup Shark Peer
 Finally, we need to explain how to set up a united application. The [SharkPeer](http://sharksystem.net/asap/javadoc/net/sharksystem/SharkPeer.html) represents this unification. It represents the collection of more than one ASAP application. There is one implementation of this interface now: 
