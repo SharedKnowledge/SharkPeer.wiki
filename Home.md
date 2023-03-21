@@ -18,9 +18,8 @@ That is what we call **Shark – Shared Knowledge**. It is a concept: Implement 
 Just a few issues needs to be tackled by a component model:
 
 1. _Different applications must not use the same format_. ASAP applications will exchange different data and provide different features. ASAP applications make themself distinguishable by defining an application name (e.g. ```"application/x-yourAppName"```). 
-.
 
-Applications might have dependencies. There is for instance an ASAP application that manages certificates. It is strongly recommended to use it instead implementing your own. This application must be initialized before an application that uses it.
+We need to know those formats descriptions when we integrate another component.
 
 2. _Applications must be initialized / created in a well-defined order_. There must be a way to get a reference to applications we want to use in our own.
 
