@@ -12,7 +12,9 @@ public class YourComponent implements SharkComponent, YourFacade {
 
 You component is described by a a single interface (```YourComponent```). It must implement ```SharkComponent``` and will usually offer another interfaces that describes all specific methods offered by your application (```YourFacade```). [Facade Pattern](https://en.wikipedia.org/wiki/Facade_pattern) is really a good thing.
 
-The ```@ASAPFormats``` annotation is mandatory. All supported formats must be declared with the ```formats``` parameter. That's it. You have successfully declared your ASAP application as Shark Component. 
+The ```@ASAPFormats``` annotation is mandatory. All supported formats must be declared with the ```formats``` parameter. That's it. You have successfully declared your ASAP application as SharkComponent. 
+
+There is nice side effect. You might be asked what your component can do. Now you have a brief answer: Read my component interface. 
 
 # Example
 [SharkPKI project](https://github.com/SharedKnowledge/SharkPKI/wiki) provides a Public Key Infrastrcuture as Shark Component. Its features are explained in a single interfaces: [SharkPKIComponent](https://github.com/SharedKnowledge/SharkPKI/blob/master/src/net/sharksystem/pki/SharkPKIComponent.java).
