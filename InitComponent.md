@@ -48,3 +48,6 @@ SharkComponentFactory dependentFactory = new DependingComponentFactory(provider)
 // can put it into component during creation.
 DependingComponent dependentComponent = (DependingComponent)dependentFactory.getComponent();
 ```
+
+# Example
+[SharkPKIComponentFactory](http://sharksystem.net/asap/javadocASAPCertificates/net/sharksystem/pki/SharkPKIComponentFactory.html) can make use of others components but does not need to. In that case, a remote key store can be injected or it can choose its own.
