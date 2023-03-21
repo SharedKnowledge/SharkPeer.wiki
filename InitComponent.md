@@ -31,6 +31,18 @@ Components use others. That is what they are made for. There is a chain (never a
 
 Lets assume a component ```ProviderComponent``` . There is a corresponing factory (```ProviderComponent```). It offers methods to others. It does not need to know its using components.
 
-Lets assume another component ```UsingComponent``` that uses methods of ```ProviderComponent```. Component developers are very aware of the providing component. This component is actually required to initialize an instance of ```UsingComponent```. This requirement can be set into software by defining a dependent factory.
+Lets assume another component ```DependingComponent``` that uses methods of ```ProviderComponent```. Component developers are very aware of the providing component. This component is actually required to initialize an instance of ```DependingComponent```. This requirement can be set into software by defining a _dependent_ factory.
 
 System initialization could look like this.
+
+```java
+SharkComponentFactory providerFactory = new ProviderComponentFactory();
+// note get Component has no parameter - never.
+ProviderComponent provider = (ProviderComponent)providerFactory.getComponent();
+
+// dependent factory need instance of another component to be created.
+SharkComponentFactory dependentFactory = new DependingComponentFactory(provider);
+
+// no parameter. Factory has already got reference of provider
+DependingComponent dependentComponent = (DependingComponent)dependentFactory.getComponent();
+```
