@@ -67,3 +67,11 @@ sharkPeer.addComponent(dependingFactory, DependingComponent.class);
 // system setup is done - start the system
 sharkPeer.start();
 ```
+# Next
+One final thing... 
+
+SharkComponents are informed about application launch. That makes perfect sense. A peer is in place. Now, your component knows that it could potentially receive messages and it can definitely send messages. 
+
+You need to implement a single method in your component to make it aware of [system launch](./LaunchComponent).
+
+
