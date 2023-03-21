@@ -1,5 +1,5 @@
 # Setup
-[You are familar with programming an ASAP peer?](https://github.com/SharedKnowledge/ASAPJava/wiki/Setup). Very good. Let's talk about components.
+[You are familar with programming an ASAP peer](https://github.com/SharedKnowledge/ASAPJava/wiki/Setup)? Very good. Let's talk about components.
  
 But before we start:: Add two additional libraries to your project: [SharkPeer](https://github.com/SharedKnowledge/SharkPeer/releases) and [ASAPHub](https://github.com/SharedKnowledge/ASAPHub/releases).
 
