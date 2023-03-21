@@ -13,3 +13,15 @@ public class YourComponentFactory implements SharkComponentFactory {
     }
 }
 ```
+
+## Init a component
+Developers using a component need two things: A factory and component interface.
+
+Code initializing your component would look likes this:
+```java
+YourComponentFactory factory = YourComponentFactory(); 
+YourComponent component = (YourComponent) factory.getComponent();
+```
+
+A factory object is used to produce an instance of your component object. Now, developers can call methods on your component (```component.yourMethod1();```).
+
