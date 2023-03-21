@@ -51,3 +51,8 @@ DependingComponent dependentComponent = (DependingComponent)dependentFactory.get
 
 # Example
 [SharkPKIComponentFactory](http://sharksystem.net/asap/javadocASAPCertificates/net/sharksystem/pki/SharkPKIComponentFactory.html) can make use of others components but does not need to. In that case, a remote key store can be injected or it can choose its own.
+
+# Next
+We know how to initialize a component and even a chain of dependent components. Now, we can put them to work by bringing them into our ASAP system. [Let's start our Shark application](./SetupSharkApp).
+
+
