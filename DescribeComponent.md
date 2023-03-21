@@ -17,7 +17,7 @@ The ```@ASAPFormats``` annotation is mandatory. All supported formats must be de
 There is nice side effect. You might be asked what your component can do. Now you have a brief answer: Read my component interface. 
 
 # Example
-[SharkPKI project](https://github.com/SharedKnowledge/SharkPKI/wiki) provides a Public Key Infrastrcuture as Shark Component. Its features are explained in a single interfaces: [SharkPKIComponent](https://github.com/SharedKnowledge/SharkPKI/blob/master/src/net/sharksystem/pki/SharkPKIComponent.java).
+[SharkPKI project](https://github.com/SharedKnowledge/SharkPKI/wiki) provides a Public Key Infrastrcuture as Shark Component. Its features are explained in a single interfaces: [SharkPKIComponent](http://sharksystem.net/asap/javadocASAPCertificates/net/sharksystem/pki/SharkPKIComponent.html).
 
 Here are a few lines: 
 
